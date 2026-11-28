@@ -11,8 +11,7 @@
 - 💬 Ask me about anything, I am happy to help!
 - 📫 How to reach me: [Connect with me on LinkedIn!](https://www.linkedin.com/in/komalilyas/)
 - 💻 I love writing code and learn anything about it
-- ⚡ Fun fact: I survive on coffee so if you wanna fund my coffee survival:<br>
-  <a href="https://www.buymeacoffee.com/ktamu" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a><br>
+>
 
 **languages and tools:**  
 
